@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="30 30 48 48">
+  <!-- El logo de la app: rombo negro con un corazón blanco -->
+  <g transform="rotate(45 54 54)">
+    <path fill="#151515" d="M42,32 L66,32 A10,10 0 0 1 76,42 L76,66 A10,10 0 0 1 66,76 L42,76 A10,10 0 0 1 32,66 L32,42 A10,10 0 0 1 42,32 Z"/>
+  </g>
+  <g transform="translate(42 42)">
+    <path fill="#ffffff" d="M12 21s-7.5-4.6-9.6-9.2C0.9 8.4 3 4.5 6.8 4.5c2.2 0 3.6 1.2 5.2 3 1.6-1.8 3-3 5.2-3 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"/>
+  </g>
+</svg>
