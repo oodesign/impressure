@@ -10,7 +10,7 @@ y GitHub Pages puede publicarlos tal cual.
 - `styles.css`: el aspecto (mismos colores y tipografías que la app)
 - `js/site.js`: idiomas disponibles (`LANGUAGES`), preguntas desplegables y desplazamiento suave
 - `privacidad.html` / `privacy.html`: política de privacidad (hay que rellenar los datos entre corchetes)
-- `assets/pantallas/`: capturas de la app, hechas con mediciones de ejemplo inventadas
+- `assets/pantallas/`: capturas de la app en castellano (y en `en/` y `ca/`, en inglés y catalán), hechas con mediciones de ejemplo inventadas
 - `assets/fonts/`: Figtree e Inter (licencia SIL Open Font License)
 
 Idiomas: castellano en la raíz, inglés en `en/` y catalán en `ca/`. La política de privacidad está en `privacidad.html`, `privacy.html` y `privacitat.html`.
