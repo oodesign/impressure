@@ -27,4 +27,4 @@ y abrir http://localhost:5191.
 
 1. Subir a la rama `main` de un repositorio público.
 2. En GitHub: **Settings → Pages → Deploy from a branch → `main` / `(root)`**.
-3. Dominio propio: ponerlo en esa misma pantalla, añadir los registros DNS en el registrador y marcar **Enforce HTTPS**.
+3. Dominio propio: `impressure.app` (archivo `CNAME`). Registros DNS en el registrador: cuatro A a 185.199.108.153, .109.153, .110.153 y .111.153, y `www` como CNAME a `oodesign.github.io`. Después, marcar **Enforce HTTPS**.
