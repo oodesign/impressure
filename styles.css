@@ -86,7 +86,7 @@ p { margin: 0 0 16px; }
 /* --- Fondo cálido animado (hero y cierre) ---------------------------------- */
 /* Tres manchas de color muy difuminadas que se mueven despacio, como el
    degradado de la cabecera de la app (melocotón y rosa). */
-.hero-glow { position: absolute; inset: 0; overflow: hidden; background: linear-gradient(135deg, #fff1e6 0%, #ffe9ea 55%, #f6ecff 100%); }
+.hero-glow { position: absolute; inset: 0; overflow: hidden; border-radius: inherit; background: linear-gradient(135deg, #fff1e6 0%, #ffe9ea 55%, #f6ecff 100%); }
 .hero-glow i { position: absolute; width: 60%; aspect-ratio: 1; border-radius: 50%; filter: blur(70px); opacity: 0.55; animation: drift 22s ease-in-out infinite alternate; }
 .hero-glow i:nth-child(1) { background: #ffb35c; left: -10%; top: -20%; }
 .hero-glow i:nth-child(2) { background: #ff8fa6; right: -15%; top: 10%; animation-duration: 28s; animation-direction: alternate-reverse; }
@@ -154,22 +154,22 @@ p { margin: 0 0 16px; }
 .dark .phone { --metal: linear-gradient(150deg, #4a4846 0%, #232221 30%, #3f3d3b 52%, #1c1b1a 78%, #363432 100%); }
 
 /* --- Hero ------------------------------------------------------------------ */
-/* Un gran panel redondeado, separado de los bordes de la ventana. */
+/* Un gran panel redondeado, separado de los bordes de la ventana. El degradado se recorta
+   al panel (.hero-glow), pero el móvil grande sobresale un poco por abajo; luego, aire. */
 .hero {
   position: relative;
-  margin: 88px 40px 0;
+  margin: 88px 40px 120px;
   border-radius: 48px;
-  overflow: hidden;
   isolation: isolate;
 }
 .hero-inner { position: relative; display: grid; grid-template-columns: 1.05fr 1fr; gap: 40px; align-items: center; min-height: min(calc(100vh - 128px), 820px); }
 .hero-content { padding: 72px 0; }
 .hero-content .lead { font-size: 20px; max-width: 540px; color: #4a4340; }
 .hero-note { margin: 16px 0 0 4px; font-size: 15px; color: var(--muted); }
-.hero-visual { position: relative; height: 640px; }
+.hero-visual { position: relative; height: 640px; align-self: end; }
 .hero-visual .phone { position: absolute; }
-.hero-visual .front { width: 300px; left: 4%; top: 36px; z-index: 2; }
-.hero-visual .back { width: 260px; right: 4%; top: 104px; transform: rotate(5deg); opacity: 0.96; }
+.hero-visual .front { width: 300px; left: 4%; bottom: -48px; z-index: 2; }
+.hero-visual .back { width: 260px; right: 4%; bottom: 36px; transform: rotate(5deg); opacity: 0.96; }
 
 /* --- Secciones y bloques ------------------------------------------------- */
 .section { padding: 120px 0; }
@@ -271,12 +271,12 @@ details p { color: var(--muted); margin: 0; padding-top: 12px; overflow: hidden;
 
 /* --- Tablets y ventanas estrechas: una columna -------------------------------- */
 @media (max-width: 900px) {
-  .hero { margin: 80px 16px 0; border-radius: 40px; }
+  .hero { margin: 80px 16px 100px; border-radius: 40px; }
   .hero-inner { grid-template-columns: 1fr; gap: 0; min-height: 0; }
   .hero-content { padding: 56px 0 8px; }
-  .hero-visual { height: 560px; width: min(100%, 480px); margin: 0 auto; }
-  .hero-visual .front { width: 250px; left: 2%; top: 30px; }
-  .hero-visual .back { width: 220px; right: 2%; top: 90px; }
+  .hero-visual { height: 500px; width: min(100%, 480px); margin: 0 auto; }
+  .hero-visual .front { width: 250px; left: 2%; bottom: -40px; }
+  .hero-visual .back { width: 220px; right: 2%; bottom: 30px; }
   .nav { display: none; }
   .langs { margin-left: auto; }
   .feature { grid-template-columns: 1fr; gap: 40px; margin-bottom: 100px; }
@@ -290,13 +290,13 @@ details p { color: var(--muted); margin: 0; padding-top: 12px; overflow: hidden;
 
 /* --- Móviles ---------------------------------------------------------------------- */
 @media (max-width: 520px) {
-  .hero { margin: 72px 8px 0; border-radius: 30px; }
+  .hero { margin: 72px 8px 80px; border-radius: 30px; }
   .hero .container { width: calc(100% - 48px); }
   .hero-content .lead { font-size: 18px; }
   .soon { height: 52px; padding: 0 24px; font-size: 16px; }
-  .hero-visual { height: 440px; }
-  .hero-visual .front { width: 200px; left: 0; top: 20px; }
-  .hero-visual .back { width: 175px; right: 0; top: 70px; }
+  .hero-visual { height: 400px; }
+  .hero-visual .front { width: 200px; left: 0; bottom: -32px; }
+  .hero-visual .back { width: 175px; right: 0; bottom: 24px; }
   .phone { padding: 2px; }
   .screen { border-width: 5px; }
   .comp-pair .phone { width: 170px; }
